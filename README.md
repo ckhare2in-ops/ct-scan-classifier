@@ -8,6 +8,9 @@ near-identical slices from one scan can land in both train and test. This projec
 model on a random split and on a split that keeps similar neighbouring slices together, then
 compares the two.
 
+**[Try the live demo](https://ckhare2in-ops-ct-scan-classifier-app-wpgzzt.streamlit.app/)**: upload one CT slice to see the
+prediction and a heatmap. Educational only, not a medical device.
+
 ## Results
 
 Run on Kaggle (GPU T4), seed 0, 26 December 2026.
